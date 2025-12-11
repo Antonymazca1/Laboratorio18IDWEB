@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Laboratorio 18 - JavaScript</title>
+</head>
+<body>
+  <h1>Laboratorio 18</h1>
+
+  <!--  Ejercicios del 3 al 6 -->
+  <section>
+    <h2>Ejercicios 3 al 6</h2>
+
+    <p><strong>Ejercicio 3:</strong> fetch con promesas (usuario 10)</p>
+    <button onclick="ejercicio3()">Ejecutar ejercicio 3</button>
+
+    <p><strong>Ejercicio 4:</strong> fetch con async/await (usuario 10)</p>
+    <button onclick="ejercicio4()">Ejecutar ejercicio 4</button>
+
+    <p><strong>Ejercicio 5:</strong> listar nombres de todos los usuarios (promesas)</p>
+    <button onclick="ejercicio5()">Ejecutar ejercicio 5</button>
+
+    <p><strong>Ejercicio 6:</strong> listar nombres de todos los usuarios (async/await)</p>
+    <button onclick="ejercicio6()">Ejecutar ejercicio 6</button>
+
+    <p><em>Los resultados se muestran en la consola del navegador (F12 → Console).</em></p>
+  </section>
+
+  <hr>
+
+  <!-- Ejerciciop 7 -->
+  <section>
+    <h2>Ejercicio 7 </h2>
+
+    <button id="btnCargar7">Cargar usuario (promesas)</button>
+
+    <div id="usuario7">
+      <p><strong>Nombre:</strong> <span id="nombre7"></span></p>
+      <p><strong>Email:</strong> <span id="email7"></span></p>
+      <p><strong>Ciudad:</strong> <span id="ciudad7"></span></p>
+    </div>
+  </section>
+
+  <hr>
+
+  <!--Ejercicio 8-->
+  <section>
+    <h2>Ejercicio 8</h2>
+
+    <button id="btnCargar8">Cargar usuario (async/await)</button>
+
+    <div id="usuario8">
+      <p><strong>Nombre:</strong> <span id="nombre8"></span></p>
+      <p><strong>Email:</strong> <span id="email8"></span></p>
+      <p><strong>Ciudad:</strong> <span id="ciudad8"></span></p>
+    </div>
+  </section>
+
+  <hr>
+
+  <!-- Ejercicio 9 y 10-->
+  <section>
+    <h2>Ejercicios 9 y 10 </h2>
+    <p>
+      El código de los módulos se ejecuta automáticamente al cargar la página.<br>
+       <h1>Probando operaciones con módulos</h1>
+
+  <!-- CARGAR APPS EJERCIO 10 -->
+    <H2>EJERCICIO 10
+    </H2>
+     <script type="module" src="app.js"></script>
+    </p>
+  </section>
+
+  <hr>
+
+  <!-- Ejercicio11 al 15-->
+  <section>
+    <h2>Ejercicios 11 al 15 </h2>
+
+    <p>Hay funciones en <code>lab18.js</code> que crean las expresiones regulares:</p>
+    <ul>
+      <li>Ejercicio 11: <code>regexPasswordFuerte</code></li>
+      <li>Ejercicio 12: <code>regexUrlSegura</code></li>
+      <li>Ejercicio 13: <code>regexQuitarHTML</code></li>
+      <li>Ejercicio 14: separación en oraciones</li>
+      <li>Ejercicio 15: <code>regexFecha</code></li>
+    </ul>
+
+    <p>Puedes abrir la consola y ver los ejemplos ejecutando:  
+      <code>probarRegex()</code>
+      desde la consola, o usando este botón:
+    </p>
+    <button onclick="probarRegex()">Probar expresiones regulares (ver consola)</button>
+  </section>
+
+  <!--  SCRIPTS -->
+  <script src="lab18.js"></script>
+
+  <!-- Módulos (ejercicios 9 y 10) -->
+  <script type="module" src="app.js"></script>
+</body>
+</html>

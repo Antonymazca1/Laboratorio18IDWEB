@@ -1,0 +1,1 @@
+const regexUrlSegura = /\bhttps:\/\/[^\s]+/g;
